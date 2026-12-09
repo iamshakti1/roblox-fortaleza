@@ -161,6 +161,6 @@ Usa el botón de la sección de inicio rápido.
 
 ---
 
-*Roblox · Actualizado 2026-12-08 · Compartido bajo licencia MIT*
+*Roblox · Actualizado 2026-12-09 · Compartido bajo licencia MIT*
 
-<!-- last reviewed 2026-12-08 -->
+<!-- last reviewed 2026-12-09 -->
